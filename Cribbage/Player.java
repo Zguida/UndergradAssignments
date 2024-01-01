@@ -7,7 +7,6 @@ public class Player {
     private int points = 0;
     private int count;
     private boolean turn = false;
-    private Card[][] visited_fifteen = new Card[4][]; 
 
     public void dealHand(Card card){
         hand.add(card);
@@ -20,8 +19,8 @@ public class Player {
         return this.points;
     }
 
-    public void setPoints(int points) {
-        this.points = points;
+    public void addPoints(int points) {
+        this.points += points;
     }
 
     public int getCount() {
@@ -55,7 +54,4 @@ public class Player {
         hand.clear();
     }
 
-    public int determine_fifteeen(){
-
-    }
 }

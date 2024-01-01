@@ -7,10 +7,11 @@ public class Driver {
         String inputHolder;
         Player Player_1 = new Player();
         Player Player_2 = new Player();
-        PointCalc GamePoints = new PointCalc();
         Deck deck = new Deck();
         Deck crib = new Deck(1);
         Scanner input = new Scanner(System.in);
+        PointCalc playerOneCalc = new PointCalc();
+        PointCalc playerTwoCalc = new PointCalc();
         int winCondition = 130;
 
         System.out.println("Lets Play Cribbage!");
@@ -22,14 +23,22 @@ public class Driver {
         }else if (firstPlayer == .5){
             Player_2.setTurn(true);
         }
-
+        MyDoubleLinkedList<Card> testHand = new MyDoubleLinkedList<>();
+        testHand.add(new Card(1, 0));
+        testHand.add(new Card(2, 0));
+        testHand.add(new Card(4, 0));
+        testHand.add(new Card(4, 1));
+        testHand.add(new Card(4, 2));
+        testHand.add(new Card(9, 3));
         while (Player_1.getPoints() != winCondition && Player_2.getPoints() != winCondition){
-            for (int i = 0; i < 6; i++) {
-                Player_1.dealHand(deck.dealCard());
-                Player_2.dealHand(deck.dealCard());
-            }
+            // for (int i = 0; i < 6; i++) {
+            //     Player_1.dealHand(deck.dealCard());
+            //     Player_2.dealHand(deck.dealCard());
+            // }
             Player_1.sortHand();
-            Player_2.sortHand();
+            // Player_2.sortHand();
+
+            Player_1.setHand(testHand);
 
             if (Player_1.getTurn() == true){
                 System.out.println("Player 1 press (1) to view cards");
@@ -53,14 +62,8 @@ public class Driver {
                 for (Card card : Player_1.getHand()) {
                     System.out.println(Player_1.getHand().indexOf(card)+1 + ": " + card);
                 }
-                
-                System.out.println("Which cards add to fifteen?");
-                for (Card card : Player_1.getHand()) {
-                    
-                }
-                if (GamePoints.fullFifteen(GamePoints.getHolder())){
-                    Player_1.setPoints(Player_1.getPoints() + 2);
-                }
+                playerOneCalc.setHand(Player_1.getHand());
+                Player_1.addPoints(playerOneCalc.checkPoints());
                 System.out.println(Player_1.getPoints());
 
                 System.out.println("Player 2 press (1) to view cards");

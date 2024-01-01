@@ -3,9 +3,7 @@ package Cribbage;
 import java.util.Comparator;
 
 public class Card implements Comparable<Card>{
-        public enum {
-
-        }
+    final String[] INDEX  = {"Ace","2","3","4","5","6","7","8","9","10","Jack","Queen","King"};
     final String[] SUIT = {"Spade", "Heart", "Diamond", "Club"};
 
     int cardIndex;
@@ -37,6 +35,13 @@ public class Card implements Comparable<Card>{
     }
     public String toString(){
         return String.format("%s of %ss", getCardIndex(), getCardSuit()); 
+    }
+    public int pointValue(){
+        if (cardIndex > 9 && !(cardIndex > 13)){
+            return 10;
+        }else{
+            return cardIndex + 1;
+        }
     }
 }
 class cardSorter implements Comparator<Card>{

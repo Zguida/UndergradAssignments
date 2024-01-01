@@ -180,7 +180,7 @@ public class MyDoubleLinkedList<V> implements List<V>{
 	public boolean isEmpty() {
 		return size == 0;
 	}
-
+	@SuppressWarnings("unchecked")
 	@Override
 	public Iterator<V> iterator() {
 		V[] array = (V[]) toArray();
@@ -251,7 +251,9 @@ public class MyDoubleLinkedList<V> implements List<V>{
 				tail = null;
 			}
 			head = head.next;
-			head.prev = null;
+			if (!(head == null)){
+				head.prev = null;
+			}
 		} else {
 			Node node = getNode(index - 1);
 			if (node.next == tail) {
@@ -434,7 +436,6 @@ public class MyDoubleLinkedList<V> implements List<V>{
 		public void add(V e) {
 			// TODO Auto-generated method stub
 			throw new UnsupportedOperationException("Unimplemented method 'add'");
-		}
-		
+		}	
 	}
 }
