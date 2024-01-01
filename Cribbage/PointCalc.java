@@ -9,7 +9,6 @@ class PointCalc{
     }
     public PointCalc(MyDoubleLinkedList<Card> hand){
         this.hand = hand;
-        this.hand = hand;
     }
     public void setHand(MyDoubleLinkedList<Card> hand){
         this.hand = hand;
