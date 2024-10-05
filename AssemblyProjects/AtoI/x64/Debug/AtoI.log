@@ -1,0 +1,18 @@
+﻿  Assembling main.asm...
+main.asm(1): error A2008: syntax error : .
+main.asm(2): error A2008: syntax error : .
+main.asm(20): error A2008: syntax error : near
+main.asm(30): error A2070: invalid instruction operands
+main.asm(31): error A2070: invalid instruction operands
+main.asm(32): error A2070: invalid instruction operands
+main.asm(33): error A2070: invalid instruction operands
+main.asm(46): error A2070: invalid instruction operands
+main.asm(49): error A2070: invalid instruction operands
+main.asm(50): error A2070: invalid instruction operands
+main.asm(53): error A2070: invalid instruction operands
+main.asm(72): error A2070: invalid instruction operands
+main.asm(73): error A2070: invalid instruction operands
+main.asm(74): error A2070: invalid instruction operands
+main.asm(75): error A2070: invalid instruction operands
+main.asm(84): fatal error A1010: unmatched block nesting : main
+C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\BuildCustomizations\masm.targets(70,5): error MSB3721: The command "ml64.exe /c /nologo /Zi /Fo"x64\Debug\main.obj" /W3 /errorReport:prompt  /Tamain.asm" exited with code 1.
