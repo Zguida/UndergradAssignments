@@ -24,6 +24,6 @@ Feel free to reach out to me through the following channels:
 
 - **Email:** [zacharie.guida@gmail.com]
 - **LinkedIn:** [www.linkedin.com/in/zacharie-guida]
-- **GitHub:** [github.com/P3can](#githum.com.P3can)
+- **GitHub:** [github.com/P3can]([#githum.com.P3can])
 
 Thank you for visiting my portfolio!
