@@ -1,29 +1,20 @@
-# Personal Portfolio
+# UndergradAssignments — Undergraduate CS Assignments & Projects
 
-Welcome to my personal portfolio! This repository showcases my work and skills as a computer science and mathematics student. Here, you will find a collection of my projects, along with descriptions and links to relevant resources.
+Consolidated archive of undergraduate computer science assignments across **Java** and **x86/x64 MASM Assembly**, overlapping with coursework from `CSC1061` and `CSC2025` alongside standalone scripts and games.
 
-## Table of Contents
+## Contents Overview
 
-- [About Me](#about-me)
-- [Skills](#skills)
-- [Contact](#contact)
+### Assembly Projects (`AssemblyProjects/`)
+Visual Studio solution (`CSC2025.sln`) and MASM projects with debug build artifacts:
+- `AtoI/`, `Conditional/`, `Exchange/`, `Fibonacci/`, `Final/` (`main.asm`, `AToI.asm`, `IToA.asm`, `ReadConsole.asm`, `WriteConsole.asm`), `HelloWorld/`, `Loop/`, `MASM/`, and `PrintLine/`.
 
-## About Me
+### Java Projects & Standalone Files
+- **Data Structures & Algorithms:** `AVLTreeRotations/`, `Fibonacci/`, `GraphTraversal/` (Maven project with `Graph.java` and `GraphTest.java`), `HashMapImplementation/` (`MyHashMap.java`), `PlaylistManager/` (`MyDoubleLinkedList.java`, `PlaylistDatabase.java`, `Song.java`), `TreeMapImplementation/` (Maven project with `MyTreeMap.java`).
+- **OOP & Applications:** `BasicRPG/` (`Character.java`, `Weapon.java`, `Driver.java`), `PhoneDesigner/` (`Phone.java`, `Repairable.java`, `BarModel.java`, `FlipModel.java`, `FoldModel.java`), `SentimentAnalysis/` (`MyHashMap.java`, `SentimentAnalysisTest.java`, `sentiment.txt`), `gettingToPhilosophy/` (`WikiPhilosophy.java`, `WikiFetcher.java`, `WikiNodeIterable.java`).
+- **Games:** `Cribbage/` (`Card.java`, `Deck.java`, `Player.java`, `PointCalc.java`, `MyDoubleLinkedList.java`, `Driver.java`), `SimpleDiceGame/` (`DiceGame.java`, `Die.java`, `Player.java`), `WarCardGame/` (`Card.java`, `Deck.java`, `Pile.java`, `War.java`).
+- **Standalone Utilities:** `CircleCalculation.java`, `StringSorting.java`, `TrianglePrinter.java`.
 
-I am a computer science and mathematics student with a focus on hardware integration and data analysis. I have a strong interest in computational theory, algorithm design, and applied mathematical concepts. This portfolio serves as a representation of my work and the skills I've developed throughout my studies.
+## Tooling & Notes
 
-## Skills
-
-- Programming Languages: Python, C, C++, R, JavaScript
-- Tools and Technologies: Git, VS Code, OpenCV, LaTeX, Overleaf
-- Areas of Expertise: Data Analysis, Algorithm Design, Hardware Integration
-
-## Contact
-
-Feel free to reach out to me through the following channels:
-
-- **Email:** [zacharie.guida@gmail.com]
-- **LinkedIn:** [www.linkedin.com/in/zacharie-guida]
-- **GitHub:** [github.com/P3can](#github.com/P3can)
-
-Thank you for visiting my portfolio!
+- **Languages:** Java (Eclipse & Maven layouts) and x86/x64 MASM (Visual Studio).
+- **Archive Note:** Contains compiled debug artifacts under `AssemblyProjects/` and standalone `.java` files at the root level.
